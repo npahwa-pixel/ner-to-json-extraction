@@ -1,0 +1,26 @@
+{
+  "qwen_q8_0.gguf": {
+    "avg_latency_ms": 687.2704145731404,
+    "p50_latency_ms": 661.0195835237391,
+    "f1": 0.6858638743455497,
+    "model_size_bytes": 1646572672
+  },
+  "qwen_q5_k_m.gguf": {
+    "avg_latency_ms": 1171.4324524393305,
+    "p50_latency_ms": 1135.3272710111924,
+    "f1": 0.6526867627785059,
+    "model_size_bytes": 1125049984
+  },
+  "qwen_q4_k_m.gguf": {
+    "avg_latency_ms": 1152.1191302189254,
+    "p50_latency_ms": 922.9866669920739,
+    "f1": 0.5019607843137256,
+    "model_size_bytes": 986048128
+  },
+  "qwen_f16.gguf": {
+    "avg_latency_ms": 1549.6358950517606,
+    "p50_latency_ms": 1518.1171460135374,
+    "f1": 0.6858638743455497,
+    "model_size_bytes": 3093668992
+  }
+}

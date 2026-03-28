@@ -1,0 +1,50 @@
+{
+  "1": {
+    "completed_requests": 100,
+    "failed_requests": 0,
+    "failure_types": [],
+    "avg_latency_ms": 2432.46391167806,
+    "p50_latency_ms": 2426.060207973933,
+    "p95_latency_ms": 4614.089407661231,
+    "p99_latency_ms": 9808.82143439143,
+    "throughput_rps": 0.41110182964472375,
+    "total_elapsed_s": 243.2487349580042
+  },
+  "4": {
+    "completed_requests": 100,
+    "failed_requests": 0,
+    "failure_types": [],
+    "avg_latency_ms": 11120.120464186766,
+    "p50_latency_ms": 11320.417020993773,
+    "p95_latency_ms": 21518.913731820063,
+    "p99_latency_ms": 44481.673320206464,
+    "throughput_rps": 0.3573086946882263,
+    "total_elapsed_s": 279.87004370900104
+  },
+  "8": {
+    "completed_requests": 97,
+    "failed_requests": 3,
+    "failure_types": [
+      "ReadTimeout"
+    ],
+    "avg_latency_ms": 31620.911532164475,
+    "p50_latency_ms": 33562.95329099521,
+    "p95_latency_ms": 67773.09100001585,
+    "p99_latency_ms": 73756.04534304464,
+    "throughput_rps": 0.22461152281474947,
+    "total_elapsed_s": 431.85673995898105
+  },
+  "16": {
+    "completed_requests": 91,
+    "failed_requests": 9,
+    "failure_types": [
+      "ReadTimeout"
+    ],
+    "avg_latency_ms": 61110.30888325563,
+    "p50_latency_ms": 70564.06116700964,
+    "p95_latency_ms": 100947.63322902145,
+    "p99_latency_ms": 111113.47365381078,
+    "throughput_rps": 0.2125260361983116,
+    "total_elapsed_s": 428.1828317500185
+  }
+}

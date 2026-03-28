@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+.venv311/
+venv/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local artifacts
+local/
+outputs/
+logs/
+tmp/
+
+# Model files
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+
+# Data
+data/raw/
+data/processed/
+!data/samples/
+!data/manifests/
+
+# HF/cache
+.cache/
+wandb/
+mlruns/
