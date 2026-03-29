@@ -30,19 +30,35 @@ This repository contains the code, scripts, and experiment summaries for **Proje
 
 The goal of this project is to train a small causal LLM to map raw text into a **strict JSON schema** of named entities.
 
-### Example Output
+## Live Link
 
+https://npahwa-ner-json-extraction.hf.space/
+
+### Example Output
+Apple was founded by Steve Jobs in California.
 ```json
 {
   "entities": [
     {
-      "type": "PER",
-      "value": "John",
+      "type": "ORG",
+      "value": "Apple",
       "start": 0,
-      "end": 4
+      "end": 5
+    },
+    {
+      "type": "PER",
+      "value": "Steve Jobs",
+      "start": 23,
+      "end": 33
+    },
+    {
+      "type": "LOC",
+      "value": "California",
+      "start": 37,
+      "end": 48
     }
   ],
-  "confidence": 0.93
+  "confidence": 1
 }
 ```
 
