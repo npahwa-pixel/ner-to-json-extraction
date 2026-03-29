@@ -9,6 +9,7 @@ This repository contains the code, scripts, and experiment summaries for **Proje
 ## Table of Contents
 
 - [Project Overview](#project-overview)
+- [Live Link](#https://npahwa-ner-json-extraction.hf.space/)
 - [Why This Is a Separate Project 3](#why-this-is-a-separate-project-3)
 - [Main Tasks](#main-tasks)
 - [Repository Structure](#repository-structure)
